@@ -1,0 +1,9 @@
+venv
+.env
+chroma_db
+clauseguard.db
+__pycache__
+.git
+.vscode
+frontend
+sample_docs
